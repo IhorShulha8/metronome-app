@@ -1,0 +1,41 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Precision Studio Palette
+val StudioLightBackground = Color(0xFFF3F5F9)
+val StudioLightSurface = Color(0xFFFFFFFF)
+val StudioLightSurfaceVariant = Color(0xFFE7ECF4)
+val StudioLightPrimary = Color(0xFF0D5BD9)
+val StudioLightOnPrimary = Color(0xFFFFFFFF)
+val StudioLightPrimaryContainer = Color(0xFFD8E6FF)
+val StudioLightOnPrimaryContainer = Color(0xFF001C47)
+val StudioLightSecondary = Color(0xFFD95D24)
+val StudioLightOnSecondary = Color(0xFFFFFFFF)
+val StudioLightSecondaryContainer = Color(0xFFFFE2D4)
+val StudioLightOnSecondaryContainer = Color(0xFF471600)
+val StudioLightOnBackground = Color(0xFF121822)
+val StudioLightOnSurface = Color(0xFF121822)
+val StudioLightOnSurfaceVariant = Color(0xFF4D586B)
+val StudioLightOutline = Color(0xFFBDC6D6)
+val StudioLightOutlineVariant = Color(0xFFDCE2EC)
+val StudioLightError = Color(0xFFBA1A1A)
+
+// Dark Precision Studio Palette
+val StudioDarkBackground = Color(0xFF0D1117)
+val StudioDarkSurface = Color(0xFF161C26)
+val StudioDarkSurfaceVariant = Color(0xFF212938)
+val StudioDarkPrimary = Color(0xFF6BA5FF)
+val StudioDarkOnPrimary = Color(0xFF002B66)
+val StudioDarkPrimaryContainer = Color(0xFF0A3E96)
+val StudioDarkOnPrimaryContainer = Color(0xFFD8E6FF)
+val StudioDarkSecondary = Color(0xFFFF925C)
+val StudioDarkOnSecondary = Color(0xFF541D00)
+val StudioDarkSecondaryContainer = Color(0xFF7D2E05)
+val StudioDarkOnSecondaryContainer = Color(0xFFFFE2D4)
+val StudioDarkOnBackground = Color(0xFFECF1F8)
+val StudioDarkOnSurface = Color(0xFFECF1F8)
+val StudioDarkOnSurfaceVariant = Color(0xFF9EABC0)
+val StudioDarkOutline = Color(0xFF394457)
+val StudioDarkOutlineVariant = Color(0xFF273041)
+val StudioDarkError = Color(0xFFFFB4AB)

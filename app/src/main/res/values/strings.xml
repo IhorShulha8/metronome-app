@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Метроном</string>
+    <string name="tab_single">Одиночний</string>
+    <string name="tab_chain">Ланцюговий</string>
+    <string name="action_start">СТАРТ</string>
+    <string name="action_stop">ЗУПИНИТИ</string>
+    <string name="action_test_click">Тест звуку</string>
+    <string name="action_tap_tempo">Тап-темп</string>
+    <string name="status_ready">ГОТОВИЙ ДО СТАРТУ</string>
+    <string name="status_single_active">АКТИВНИЙ РИТМ</string>
+    <string name="status_transition">ЛІНІЙНИЙ ПЕРЕХІД</string>
+    <string name="label_muted_warning">Гучність медіа на 0 — клік не буде чутно</string>
+    <string name="action_unmute">Увімкнути звук</string>
+</resources>

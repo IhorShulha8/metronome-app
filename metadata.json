@@ -1,0 +1,6 @@
+{
+  "name": "Метроном",
+  "description": "Точний метроном з одиночним режимом, живим керуванням BPM та ланцюгами лінійного переходу швидкості.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
