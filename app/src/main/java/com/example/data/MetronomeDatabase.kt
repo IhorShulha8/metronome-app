@@ -20,7 +20,7 @@ abstract class MetronomeDatabase : RoomDatabase() {
                     MetronomeDatabase::class.java,
                     "metronome_database"
                 )
-                .fallbackToDestructiveMigration()
+                .fallbackToDestructiveMigration(dropAllTables = true)
                 .build()
                 INSTANCE = instance
                 instance

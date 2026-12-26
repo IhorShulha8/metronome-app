@@ -150,7 +150,7 @@ fun StickyPlaybackBar(
                 shape = RoundedCornerShape(16.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = if (state.isPlaying) colors.error else accentColor,
-                    contentColor = Color.White
+                    contentColor = if (state.isPlaying) Color.White else if (isTransition) colors.onSecondary else colors.onPrimary
                 )
             ) {
                 Icon(
@@ -326,7 +326,7 @@ fun PlaybackDeck(
                         ) {
                             for (beat in 1..displayMeter.coerceIn(2, 7)) {
                                 val isActive = state.isPlaying && state.currentBeatInMeasure == beat
-                                val dotColor = if (isActive) accentColor else colors.surfaceVariant
+                                val dotColor = if (isActive) accentColor else colors.outline.copy(alpha = 0.55f)
                                 val dotScale by animateFloatAsState(
                                     targetValue = if (isActive) 1.3f else 1.0f,
                                     animationSpec = spring(stiffness = Spring.StiffnessHigh),

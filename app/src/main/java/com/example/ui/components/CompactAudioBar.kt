@@ -9,7 +9,6 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -20,7 +19,6 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeOff
@@ -216,29 +214,28 @@ fun CompactAudioBar(
 
                 Spacer(modifier = Modifier.height(6.dp))
 
-                // 5 pitch-graded sound buttons
+                // All 5 pitch-graded sound buttons visible at once across full width
                 Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
                     SoundTimbre.entries.forEach { timbre ->
                         val selected = timbre == selectedTimbre
                         Column(
                             modifier = Modifier
+                                .weight(1f)
                                 .heightIn(min = 50.dp)
-                                .clip(RoundedCornerShape(14.dp))
+                                .clip(RoundedCornerShape(12.dp))
                                 .background(
                                     if (selected) colors.primaryContainer else colors.surfaceVariant.copy(alpha = 0.65f)
                                 )
                                 .border(
                                     width = if (selected) 1.5.dp else 1.dp,
                                     color = if (selected) colors.primary else colors.outlineVariant,
-                                    shape = RoundedCornerShape(14.dp)
+                                    shape = RoundedCornerShape(12.dp)
                                 )
                                 .clickable { onSelectTimbre(timbre) }
-                                .padding(horizontal = 12.dp, vertical = 8.dp)
+                                .padding(horizontal = 3.dp, vertical = 7.dp)
                                 .testTag("timbre_${timbre.name.lowercase()}"),
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.Center
@@ -246,16 +243,20 @@ fun CompactAudioBar(
                             Text(
                                 text = timbre.labelUk,
                                 style = MaterialTheme.typography.labelMedium.copy(
-                                    fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
+                                    fontSize = 10.5.sp,
+                                    fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold,
+                                    letterSpacing = 0.sp
                                 ),
+                                maxLines = 1,
                                 color = if (selected) colors.onPrimaryContainer else colors.onSurface
                             )
                             Text(
                                 text = timbre.pitchLabelUk,
                                 style = MaterialTheme.typography.bodySmall.copy(
                                     fontFamily = JetBrainsMonoFontFamily,
-                                    fontSize = 10.sp
+                                    fontSize = 9.sp
                                 ),
+                                maxLines = 1,
                                 color = if (selected) colors.primary else colors.onSurfaceVariant
                             )
                         }
