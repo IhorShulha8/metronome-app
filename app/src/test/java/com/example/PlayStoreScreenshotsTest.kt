@@ -57,7 +57,7 @@ import org.robolectric.annotation.GraphicsMode
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
-@Config(qualifiers = RobolectricDeviceQualifiers.Pixel8, sdk = [36])
+@Config(qualifiers = "w405dp-h720dp-xxhdpi", sdk = [36])
 class PlayStoreScreenshotsTest {
 
     @get:Rule
